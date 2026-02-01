@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536906051198",
+    "project_id": "shortestpath-91feb",
+    "storage_bucket": "shortestpath-91feb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536906051198:android:aa98903df63a3d4ecc722f",
+        "android_client_info": {
+          "package_name": "com.example.shortestpath"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9jbO2TtseU5C3wjawca-wn7nz0MkvrWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
