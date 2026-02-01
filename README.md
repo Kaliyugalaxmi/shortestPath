@@ -85,3 +85,26 @@ Quick Route addresses this by providing secure login functionality along with tr
 - Minimum 3 GB RAM
 - GPS-enabled Android device
 - Quad-core processor or higher
+
+## ✅ Advantages
+-Secure user authentication
+
+-Real-world route calculation
+
+-Open-source map integration
+
+-Educational and practical implementation
+
+## ⚠️ Limitations
+-Internet connectivity required
+
+-GPS accuracy varies by environment
+
+-No live traffic support
+
+## 🚀 Future Enhancements
+-Live traffic updates
+
+-Route history tracking
+
+-Offline maps support
